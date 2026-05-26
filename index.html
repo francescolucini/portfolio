@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work in progress</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      height: 100%;
+      background: black;
+      color: white;
+      font-family: serif;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+    }
+
+    p {
+      position: relative;
+      font-size: 2rem;
+    }
+
+    p::after {
+      content: ".";
+      position: absolute;
+      animation: dots 1.5s steps(1) infinite;
+    }
+
+    @keyframes dots {
+      0% {
+        content: ".";
+      }
+
+      33% {
+        content: "..";
+      }
+
+      66% {
+        content: "...";
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <p>work in progress</p>
+</body>
+
+</html>
